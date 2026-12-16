@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Ecommerce.Models/Ecommerce.Models.csproj" />
+  <Project Path="Ecommerce.OrderService/Ecommerce.OrderService.csproj" />
+  <Project Path="Ecommerce.ProductService/Ecommerce.ProductService.csproj" />
+  <Project Path="EcommerceKafka/EcommerceKafka.csproj" />
+</Solution>
